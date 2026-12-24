@@ -14,17 +14,17 @@
 
 ## Editors
 
-| # | Contributers | Current |
-|---|--------------|:-------:|
-| 1 | R4T          | ✅ |
-| 2 | Ayydxn       | ✅ | 
-| 3 | Logo         | ✅ | 
+| # | Contributers |  Current  |
+|---|--------------|:---------:|
+| 1 | R4T          |     ✅     |
+| 2 | Ayydxn       |     ✅     | 
+| 3 | Logo         |     ✅     | 
 | 4 | Nukebob3     | (～￣▽￣)～)✅ |
-| 5 | icanhazsmard | ✅ |
-| 6 | X_explotion  | ✅ |
-| 7 | Meniscus     |  ✅  | 
-| 8 | ???          |    | 
-| 9 | ???          |    | 
+| 5 | icanhazsmard |     ✅     |
+| 6 | X_explotion  |     ✅     |
+| 7 | Meniscus     |    ✅      | 
+| 8 | ???          |           | 
+| 9 | ???          |           | 
 
 
 ## Project Info
