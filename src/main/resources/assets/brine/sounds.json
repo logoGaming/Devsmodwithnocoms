@@ -1,0 +1,12 @@
+{
+  "poo": {
+    "sounds": [
+      "brine:poo"
+    ]
+  },
+  "fly": {
+    "sounds": [
+      "brine:fly"
+    ]
+  }
+}

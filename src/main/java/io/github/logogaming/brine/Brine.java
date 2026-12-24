@@ -5,6 +5,7 @@ import io.github.logogaming.brine.entity.ModEntityTypes;
 import io.github.logogaming.brine.item.BrineItems;
 import io.github.logogaming.brine.logging.BrineLogger;
 import io.github.logogaming.brine.oxygen.BrineAttributes;
+import io.github.logogaming.brine.sound.BrineSoundEvents;
 import io.github.logogaming.brine.util.BrineFishing;
 import io.github.logogaming.brine.world.BrineDimensions;
 import io.github.logogaming.brine.world.BrineEntitySpawns;
@@ -35,6 +36,10 @@ import net.minecraft.world.phys.Vec3;
 
 import java.util.Optional;
 
+// TODO: I FORGOT TO MAKE MY POOP PICKUPABLE SOMEONE PLS
+// WE CAN THROW POOP AT EACH OTHER
+// brine/entity/custom/PoopEntity
+// Also maybe I forgot to adjust to poop interval in the LivingEntity mixin
 public class Brine implements ModInitializer {
 
     public static final String MOD_ID = "brine";
@@ -53,6 +58,8 @@ public class Brine implements ModInitializer {
         ModEntityTypes.registerAttributes();
         ModEntityTypes.registerModEntityTypes();
         BrineEntitySpawns.addEntitySpawns();
+        BrineParticleTypes.registerParticles();
+        BrineSoundEvents.init();
 
         ServerLifecycleEvents.SERVER_STARTED.register(server -> {
             ServerLevel level = server.getLevel(BrineDimensions.BRINE);

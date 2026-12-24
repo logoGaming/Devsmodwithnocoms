@@ -77,6 +77,11 @@ public final class BrineItems {
         )
     );
 
+    public static final Item POOP = register(
+            "poop",
+            new PoopItem(new Item.Properties().stacksTo(69))
+    );
+
 
     public static final Item KELPOXYGENTANK = register(
         "kelp-oxygen-tank",
@@ -187,6 +192,7 @@ public final class BrineItems {
             itemGroup.accept(BrineItems.CLAM_SPAWN_EGG);
             itemGroup.accept(BrineItems.BARNACLE_ROD);
             itemGroup.accept(BrineItems.IRON_ROD);
+            itemGroup.accept(BrineItems.POOP);
         });
 
         GearMaterial.initialize();

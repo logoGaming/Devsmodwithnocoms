@@ -2,6 +2,7 @@ package io.github.logogaming.brine.entity;
 
 import io.github.logogaming.brine.Brine;
 import io.github.logogaming.brine.entity.custom.ClamEntity;
+import io.github.logogaming.brine.entity.custom.PoopEntity;
 import net.fabricmc.fabric.api.object.builder.v1.entity.FabricDefaultAttributeRegistry;
 import net.minecraft.core.Registry;
 import net.minecraft.core.registries.BuiltInRegistries;
@@ -26,6 +27,15 @@ public class ModEntityTypes {
             "clam",
             EntityType.Builder.<ClamEntity>of(ClamEntity::new, MobCategory.WATER_CREATURE)
                     .sized(0.75f, .6f)
+    );
+
+    public static final EntityType<PoopEntity> POOP = register(
+            "poop",
+            EntityType.Builder.<PoopEntity>of(PoopEntity::new, MobCategory.MISC)
+                    .sized(0.75f, .6f)
+                    .eyeHeight(0.13F)
+                    .clientTrackingRange(4)
+                    .updateInterval(20)
     );
 
     private static <T extends Entity> EntityType<T> register(String name, EntityType.Builder<T> builder) {
